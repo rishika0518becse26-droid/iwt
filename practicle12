@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile - Selectors</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            color: #374151;
+            margin: 24px;
+        }                                   /* inheritance */
+
+        p {
+            color: #2563eb;
+        }                                   /* element selector */
+
+        .info {
+            background: #e0f2fe;
+            padding: 6px;
+        }                                   /* class selector */
+
+        #name {
+            color: #b91c1c;
+            font-size: 26px;
+        }                                   /* ID selector */
+
+        input[type="text"] {
+            border: 2px solid #7c3aed;
+            padding: 4px;
+        }                                   /* attribute selector */
+
+        p.info {
+            color: #15803d;
+        }                                   /* combined selector */
+
+        div p {
+            font-style: italic;
+        }                                   /* descendant selector */
+
+        div#card p.info {
+            color: #c2410c;
+            font-weight: bold;
+        }                                   /* higher specificity */
+    </style>
+</head>
+
+<body>
+    <h1 id="name">Rishika</h1>
+
+    <p>Plain paragraph - element selector (blue).</p>
+    <p class="info">Class + element - green.</p>
+
+    <div id="card">
+        <p>Paragraph inside div - inherited italic.</p>
+        <p class="info">Most specific rule wins - orange bold.</p>
+    </div>
+
+    <p>Name: <input type="text" value="Rishika"></p>
+</body>
+</html>
