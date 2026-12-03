@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible Student Page</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            font-size: 18px;
+            line-height: 1.5;
+            color: #111;
+        }
+
+        .skip {
+            position: absolute;
+            left: 10px;
+            top: -40px;
+            background: #000;
+            color: #fff;
+            padding: 6px;
+        }
+
+        .skip:focus {
+            top: 6px;
+        }
+
+        header,
+        main,
+        footer {
+            padding: 12px 24px;
+        }
+
+        header {
+            background: #1e3a8a;
+            color: #fff;
+        }
+
+        header a {
+            color: #fff;
+        }
+
+        a:focus,
+        input:focus,
+        button:focus,
+        select:focus {
+            outline: 3px solid #f59e0b;
+            outline-offset: 2px;
+        }
+
+        label {
+            display: block;
+            margin-top: 8px;
+            font-weight: bold;
+        }
+
+        input,
+        select {
+            padding: 6px;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 8px 16px;
+            font-size: 16px;
+            margin-top: 10px;
+            background: #1e3a8a;
+            color: #fff;
+            border: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to main content</a>
+
+    <header>
+        <h1>Student Help Desk</h1>
+        <nav aria-label="Main navigation">
+            <a href="#main">Home</a> |
+            <a href="#form">Request</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <img src="images/fest.svg" alt="Colourful banner of the college tech fest" width="240">
+
+        <h2 id="form">Submit a Request</h2>
+
+        <form>
+            <label for="nm">Full name</label>
+            <input id="nm" type="text" autocomplete="name" required aria-required="true" value="Rishika">
+
+            <label for="ty">Request type</label>
+            <select id="ty">
+                <option>Certificate</option>
+                <option>ID Card</option>
+            </select>
+
+            <button type="submit">Submit request</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>Need help? Email helpdesk@college.edu</p>
+    </footer>
+</body>
+
+</html>
