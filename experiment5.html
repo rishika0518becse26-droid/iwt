@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara University Fest 2026</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff5ed;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(120deg, #751522, #bd2938, #ed8b54);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        header h1 {
+            margin: 5px;
+            font-size: 38px;
+        }
+
+        nav {
+            background-color: #64121e;
+            text-align: center;
+            padding: 14px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd27d;
+        }
+
+        section {
+            margin: 22px;
+            padding: 25px;
+            background-color: white;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #8d1c2b;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .welcome,
+        .event-details {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .welcome div,
+        .event-details div {
+            flex: 1;
+        }
+
+        .welcome img,
+        .event-details img {
+            width: 42%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .activities {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .activity {
+            background-color: #fff0e4;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            border: 1px solid #efc8ad;
+        }
+
+        .activity h3 {
+            color: #8d1c2b;
+        }
+
+        .media {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 22px;
+        }
+
+        .media-box {
+            padding: 20px;
+            background-color: #fff0e4;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        audio,
+        iframe {
+            width: 100%;
+            margin-top: 12px;
+        }
+
+        iframe {
+            height: 250px;
+            border: 0;
+            border-radius: 10px;
+        }
+
+        .register {
+            text-align: center;
+        }
+
+        button {
+            background-color: #8d1c2b;
+            color: white;
+            padding: 13px 26px;
+            border: none;
+            border-radius: 7px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #bd2938;
+        }
+
+        footer {
+            background-color: #64121e;
+            color: white;
+            text-align: center;
+            padding: 16px;
+        }
+
+        @media (max-width: 700px) {
+            .welcome,
+            .event-details,
+            .media {
+                display: block;
+            }
+
+            .welcome img,
+            .event-details img {
+                width: 100%;
+                margin-top: 15px;
+            }
+
+            .activities {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>CHITKARA UNIVERSITY FEST 2026</h1>
+        <p>Celebrating Talent, Creativity and Togetherness!</p>
+        <p><b>Venue: Chitkara University, Punjab Campus</b></p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#activities">Activities</a>
+        <a href="#media">Media</a>
+        <a href="#register">Register</a>
+    </nav>
+
+    <!-- Welcome Section -->
+    <section id="home">
+        <div class="welcome">
+            <div>
+                <h2>Welcome to Chitkara Fest!</h2>
+                <p>
+                    Get ready for a lively celebration of music, dance,
+                    creativity and campus life. Chitkara University Fest
+                    brings students together to share their talents,
+                    enjoy performances and create memorable experiences.
+                </p>
+                <p><b>Come, participate and celebrate with us!</b></p>
+            </div>
+
+            <img
+                src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/2026/about/experience-campus-pic01-mob.webp"
+                alt="Chitkara University campus">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About the Event</h2>
+
+        <div class="event-details">
+            <img
+                src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/2026/about/Student-Clubs-Societies-pic.webp"
+                alt="Student clubs and campus life at Chitkara University">
+
+            <div>
+                <p>
+                    Chitkara University Fest is a student-focused
+                    celebration of campus culture. It gives students a
+                    chance to perform, meet other students and take part
+                    in fun activities.
+                </p>
+                <p><b>Venue:</b> Chitkara University, Punjab Campus</p>
+                <p><b>Activities:</b> Music, dance, games and DJ Night</p>
+                <p><b>Date:</b> To be announced</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities">
+        <h2>Fest Activities</h2>
+
+        <div class="activities">
+            <div class="activity">
+                <h3>🎵 Music</h3>
+                <p>Enjoy songs and musical performances by students.</p>
+            </div>
+
+            <div class="activity">
+                <h3>💃 Dance</h3>
+                <p>Watch energetic dance performances and cultural shows.</p>
+            </div>
+
+            <div class="activity">
+                <h3>💡 Creativity</h3>
+                <p>Explore student ideas, projects and creative displays.</p>
+            </div>
+
+            <div class="activity">
+                <h3>🎮 Games</h3>
+                <p>Join fun games and friendly campus competitions.</p>
+            </div>
+
+            <div class="activity">
+                <h3>🎧 DJ Night</h3>
+                <p>Enjoy an evening of music, lights and dancing with friends.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audio and Video Section -->
+    <section id="media">
+        <h2>Event Media</h2>
+
+        <div class="media">
+            <div class="media-box">
+                <h3>🎵 Fest Background Music</h3>
+                <p>Play the music while browsing the event webpage.</p>
+
+                <audio controls preload="metadata">
+                    <source
+                        src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+                        type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+
+            <div class="media-box">
+                <h3>🎬 Chitkara University Fest Event</h3>
+                <p>Watch a video of a Chitkara University event.</p>
+
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/Wh2gRFJYNq0"
+                    title="Chitkara University Fest Event"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="register">
+        <h2>Be a Part of the Celebration!</h2>
+        <p>Join the event and enjoy the exciting campus activities.</p>
+
+        <a href="https://www.chitkara.edu.in/campus-life/" target="_blank">
+            <button type="button">Explore Chitkara Campus</button>
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Chitkara University Fest | HTML5 Experiment</p>
+    </footer>
+
+</body>
+</html>
+
+
