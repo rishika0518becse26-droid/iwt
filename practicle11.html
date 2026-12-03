@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Types</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style11.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h2 {
+            color: #1d4ed8;
+            text-decoration: underline;
+            font-family: Georgia, serif;
+        }
+
+        p {
+            font-size: 16px;
+            text-transform: capitalize;
+        }
+
+        .box {
+            width: 60%;
+            padding: 1em;
+            margin: 20px auto;
+            border: 2px dashed #6d28d9;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Welcome to My Styled Page</h1>
+
+    <div class="box">
+        <h2>Internal Style</h2>
+        <p>this paragraph is styled by the internal css block.</p>
+        <p class="note">This text uses the external css class named note.</p>
+
+        <!-- Inline CSS -->
+        <p style="color:#be123c; font-size:20px; font-weight:bold; text-align:right;">
+            This one uses inline CSS (highest priority).
+        </p>
+    </div>
+</body>
+</html>
+style11.css
+/* External CSS file : style11.css */
+body {
+    background-color: #f8fafc;
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+h1 {
+    color: #7c2d12;
+    font-size: 28px;
+    text-align: center;
+}
+
+.note {
+    color: #065f46;
+    font-size: 1.1em;
+    line-height: 1.6;
+    letter-spacing: 1px;
+}
