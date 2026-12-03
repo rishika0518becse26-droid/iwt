@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 24px;
+            background: #f0fdf4;
+        }
+        form {
+            background: #fff;
+            padding: 16px 22px;
+            width: 430px;
+            border: 1px solid #86efac;
+            border-radius: 8px;
+        }
+        label {
+            display: inline-block;
+            width: 120px;
+            margin: 6px 0;
+        }
+        button {
+            padding: 6px 14px;
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Student Registration Portal</h2>
+    <form action="#" method="post">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" value="Rishika"><br>
+
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" name="pass" value="secret12"><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="g" checked> Female
+        <input type="radio" name="g"> Male
+        <input type="radio" name="g"> Other<br>
+
+        <label>Hobbies:</label>
+        <input type="checkbox" checked> Music
+        <input type="checkbox"> Coding
+        <input type="checkbox" checked> Art<br>
+
+        <label for="course">Course:</label>
+        <select id="course" name="course">
+            <option>B.Tech CSE</option>
+            <option>B.Tech IT</option>
+            <option>BCA</option>
+        </select><br>
+
+        <label for="addr">Address:</label>
+        <textarea id="addr" rows="3" cols="26">Jaipur, Rajasthan</textarea><br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
