@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f3f4f6;
+        }
+
+        nav {
+            background: #1f2937;
+            padding: 10px 24px;
+        }
+
+        nav a {
+            color: #fff;
+            margin-right: 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #fbbf24;
+        }
+
+        .box {
+            display: flex;
+            gap: 16px;
+            padding: 18px 24px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 14px;
+            border-radius: 8px;
+            flex: 1;
+            box-shadow: 0 1px 4px #0003;
+        }
+
+        button {
+            background: #2563eb;
+            color: #fff;
+            border: 0;
+            padding: 8px 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            margin: 4px 0 8px;
+            padding: 6px;
+        }
+
+        #msg {
+            display: none;
+            margin-top: 8px;
+            padding: 8px;
+            background: #dcfce7;
+            color: #166534;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="#">Dashboard</a>
+        <a href="#">Courses</a>
+        <a href="#">Results</a>
+        <a href="#">Feedback</a>
+    </nav>
+
+    <div class="box">
+        <div class="card">
+            <h3>Welcome, Rishika</h3>
+            <p>Enrollment: 2610990518</p>
+            <p>Attendance: 87%</p>
+            <button>View Timetable</button>
+        </div>
+
+        <div class="card">
+            <h3>Notices</h3>
+            <ul>
+                <li>Mid-sem exam from 5 Dec</li>
+                <li>Fee last date 30 Nov</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Feedback</h3>
+            <form id="f">
+                <label>Your Name</label>
+                <input id="nm" required>
+
+                <label>Message</label>
+                <textarea rows="3" required></textarea>
+
+                <button type="submit">Send</button>
+            </form>
+            <div id="msg">Thank you! Your feedback has been submitted.</div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('f').addEventListener('submit', function (e) {
+            e.preventDefault();
+            document.getElementById('msg').style.display = 'block';
+        });
+    </script>
+</body>
+
+</html>
