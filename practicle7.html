@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Registration with Validation</title>
+ <style>
+        body {
+            font-family: Arial;
+            margin: 24px;
+            background: #fff7ed;
+        }
+
+        form {
+            background: #fff;
+            padding: 16px 22px;
+            width: 470px;
+            border: 1px solid #fdba74;
+            border-radius: 8px;
+        }
+        label {
+            display: inline-block;
+            width: 130px;
+            margin: 7px 0;
+        }
+
+        input:valid {
+            border: 2px solid #16a34a;
+        }
+
+        input:invalid {
+            border: 2px solid #dc2626;
+        }
+
+        small {
+            color: #7c2d12;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Registration Form (with Validation)</h2>
+
+    <form>
+        <label for="n">Name:</label>
+        <input id="n" type="text" required minlength="3" maxlength="30" value="Ri">
+        <br>
+
+        <label for="e">Email:</label>
+        <input id="e" type="email" required value="rishika@example.com">
+        <br>
+
+        <label for="m">Mobile:</label>
+        <input id="m" type="text" required pattern="[6-9][0-9]{9}"
+               title="10 digit number starting 6-9" value="12345">
+        <br>
+
+        <label for="a">Age:</label>
+        <input id="a" type="number" min="17" max="30" required value="19">
+        <br>
+
+        <label for="p">Password:</label>
+        <input id="p" type="password" required minlength="8" maxlength="16" value="abc">
+        <br>
+
+        <small>Green border = valid, Red border = invalid</small>
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+
+</html>
